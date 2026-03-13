@@ -1,0 +1,57 @@
+---
+const steps = [
+  {
+    number: "01",
+    title: "Descarga la App",
+    description: "Disponible gratis en App Store y Google Play. Instálala en segundos.",
+    icon: '<path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
+  },
+  {
+    number: "02",
+    title: "Registra tu Negocio",
+    description: "Crea tu cuenta, configura tu empresa y empieza a agregar productos.",
+    icon: '<path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/>',
+  },
+  {
+    number: "03",
+    title: "Gestiona Todo",
+    description: "Vende, controla inventario, flujo de caja y cuentas por cobrar desde un solo lugar.",
+    icon: '<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>',
+  },
+];
+---
+
+<section class="py-24 bg-gradient-to-b from-ice-blue to-background">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16" data-animate>
+      <span class="inline-flex items-center px-4 py-1.5 bg-primary/10 text-primary text-sm font-semibold rounded-full mb-4">
+        Fácil de usar
+      </span>
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Empieza en 3 simples pasos
+      </h2>
+      <p class="text-text-secondary max-w-xl mx-auto">
+        No necesitas experiencia técnica. SYSPOS está diseñado para que cualquier
+        persona pueda gestionar su negocio desde el primer día.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+      <!-- Connecting line (desktop only) -->
+      <div class="hidden md:block absolute top-16 left-[16.67%] right-[16.67%] h-0.5 bg-gradient-to-r from-primary/20 via-primary to-primary/20"></div>
+
+      {steps.map((step, index) => (
+        <div class="relative flex flex-col items-center text-center" data-animate data-delay={(index * 150).toString()}>
+          <div class="relative z-10 w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center mb-6 shadow-lg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <Fragment set:html={step.icon} />
+            </svg>
+          </div>
+          <span class="text-5xl font-extrabold text-primary/10 absolute -top-2 right-4 md:right-auto md:left-4">{step.number}</span>
+          <h3 class="text-lg font-bold mb-2">{step.title}</h3>
+          <p class="text-sm text-text-secondary leading-relaxed max-w-xs">{step.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

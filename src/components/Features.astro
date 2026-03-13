@@ -1,0 +1,34 @@
+---
+import FeatureCard from "./FeatureCard.astro";
+import { features } from "../data/features";
+---
+
+<section id="features" class="py-24 bg-background">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16" data-animate>
+      <span class="inline-flex items-center px-4 py-1.5 bg-primary/10 text-primary text-sm font-semibold rounded-full mb-4">
+        Funcionalidades
+      </span>
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Todo lo que tu negocio necesita
+      </h2>
+      <p class="text-text-secondary max-w-xl mx-auto">
+        Una sola aplicación para gestionar cada aspecto de tu operación
+        comercial, desde el punto de venta hasta las cuentas por cobrar.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {
+        features.map((feature, index) => (
+          <FeatureCard
+            icon={feature.icon}
+            title={feature.title}
+            description={feature.description}
+            delay={index * 100}
+          />
+        ))
+      }
+    </div>
+  </div>
+</section>

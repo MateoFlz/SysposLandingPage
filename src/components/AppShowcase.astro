@@ -1,0 +1,371 @@
+---
+
+---
+
+<section id="app" class="py-24 bg-background relative overflow-hidden">
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-primary/3 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 w-80 h-80 bg-primary-light/3 rounded-full blur-3xl"></div>
+  </div>
+
+  <div class="max-w-6xl mx-auto px-6 relative">
+    <div class="text-center mb-16" data-animate>
+      <span class="inline-flex items-center px-4 py-1.5 bg-primary/10 text-primary text-sm font-semibold rounded-full mb-4">
+        Conoce la App
+      </span>
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Todo lo que necesitas, en tu bolsillo
+      </h2>
+      <p class="text-text-secondary max-w-xl mx-auto">
+        Descubre las pantallas principales de SYSPOS y cómo cada módulo
+        está diseñado para simplificar tu día a día.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+
+      <!-- Screen 1: POS Cobrar -->
+      <div class="flex flex-col items-center" data-animate data-delay="0">
+        <div class="phone-mockup mb-6 hover:scale-105 transition-transform duration-500">
+          <div class="w-full h-full bg-white flex flex-col text-[#1E293B] overflow-hidden">
+            <div class="px-3 pt-8 pb-2 flex-1 flex flex-col">
+              <!-- AppBar -->
+              <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-2">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1E293B" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                  <div>
+                    <p class="text-[11px] font-bold">Cobrar</p>
+                    <p class="text-[7px] text-[#4682B4] font-bold tracking-wider">Orden #0024</p>
+                  </div>
+                </div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#64748B"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+              </div>
+
+              <!-- Tab Bar -->
+              <div class="flex bg-[#F8FAFC] rounded-xl p-0.5 border border-[#E2E8F0] mb-3">
+                <div class="flex-1 bg-white rounded-lg py-1.5 text-center shadow-sm">
+                  <span class="text-[8px] font-bold text-[#1E293B] flex items-center justify-center gap-1">
+                    <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z"/></svg>
+                    Venta Local
+                  </span>
+                </div>
+                <div class="flex-1 py-1.5 text-center">
+                  <span class="text-[8px] text-[#94A3B8] flex items-center justify-center gap-1">
+                    <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M19 7c0-1.1-.9-2-2-2h-3v2h3v2.65L13.52 14H10V9H6c-2.21 0-4 1.79-4 4v3h2c0 1.66 1.34 3 3 3s3-1.34 3-3h4.48L19 10.35V7z"/></svg>
+                    Domicilio
+                  </span>
+                </div>
+              </div>
+
+              <!-- Client Card -->
+              <div class="bg-[#F8FAFC] rounded-xl p-2.5 border border-[#E2E8F0] mb-3 flex items-center gap-2">
+                <div class="w-7 h-7 rounded-full bg-[#4682B4]/10 flex items-center justify-center">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#4682B4"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                </div>
+                <div class="flex-1">
+                  <p class="text-[8px] font-bold">Carlos Rodríguez</p>
+                  <p class="text-[7px] text-[#64748B]">Cliente frecuente</p>
+                </div>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+              </div>
+
+              <!-- Método de Pagos -->
+              <p class="text-[8px] font-bold mb-1.5 text-[#64748B] tracking-wider uppercase">Método de Pago</p>
+              <div class="grid grid-cols-3 gap-1.5 mb-3">
+                <div class="bg-[#4682B4]/10 border-2 border-[#4682B4] rounded-xl py-2 text-center">
+                  <svg class="mx-auto mb-0.5" width="14" height="14" viewBox="0 0 24 24" fill="#4682B4"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+                  <p class="text-[6px] font-bold text-[#4682B4]">Efectivo</p>
+                </div>
+                <div class="bg-white border border-[#E2E8F0] rounded-xl py-2 text-center">
+                  <svg class="mx-auto mb-0.5" width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
+                  <p class="text-[6px] text-[#94A3B8]">Transferencia</p>
+                </div>
+                <div class="bg-white border border-[#E2E8F0] rounded-xl py-2 text-center">
+                  <svg class="mx-auto mb-0.5" width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
+                  <p class="text-[6px] text-[#94A3B8]">POS</p>
+                </div>
+              </div>
+
+              <!-- Spacer -->
+              <div class="flex-1"></div>
+            </div>
+
+            <!-- Bottom Total + Button -->
+            <div class="bg-white/90 border-t border-[#E2E8F0] p-3">
+              <div class="flex items-center justify-between mb-2">
+                <div>
+                  <p class="text-[7px] text-[#64748B]">Total a Pagar</p>
+                  <p class="text-[18px] font-extrabold">$29,274</p>
+                </div>
+                <span class="text-[7px] bg-[#4682B4]/10 text-[#4682B4] font-bold px-2 py-1 rounded-lg">Impuestos Incluidos</span>
+              </div>
+              <button class="w-full bg-[#4682B4] text-white text-[9px] font-bold py-3 rounded-2xl flex items-center justify-center gap-1.5" style="box-shadow: 0 4px 16px rgba(70,130,180,0.4);">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                Finalizar Recibo
+              </button>
+            </div>
+          </div>
+        </div>
+        <h3 class="text-lg font-bold text-text mb-1">Punto de Venta</h3>
+        <p class="text-sm text-text-secondary text-center">Cobrar profesional con múltiples métodos de pago</p>
+      </div>
+
+      <!-- Screen 2: Flujo de Caja -->
+      <div class="flex flex-col items-center" data-animate data-delay="150">
+        <div class="phone-mockup mb-6 hover:scale-105 transition-transform duration-500">
+          <div class="w-full h-full bg-[#F8FAFC] flex flex-col text-[#1E293B] overflow-hidden">
+            <div class="px-4 pt-8 pb-2 flex-1 flex flex-col gap-3">
+              <!-- Header -->
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1E293B" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                  <p class="text-[12px] font-bold">Transacciones de Caja</p>
+                </div>
+                <span class="text-[8px] font-bold text-[#4682B4]">Exportar</span>
+              </div>
+
+              <!-- Balance Card -->
+              <div class="bg-white rounded-2xl p-3 border border-[#E2E8F0]" style="box-shadow: 0 2px 8px rgba(70,130,180,0.08);">
+                <p class="text-[7px] text-[#64748B] font-bold tracking-widest uppercase mb-1">SALDO TOTAL</p>
+                <p class="text-[24px] font-extrabold text-[#4682B4] leading-none">$1,250,000</p>
+                <span class="inline-flex items-center gap-0.5 mt-1 text-[7px] font-bold bg-[#10B981]/10 text-[#10B981] px-1.5 py-0.5 rounded-full">
+                  <svg width="6" height="6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="18 15 12 9 6 15"/></svg>
+                  +8.3% vs Ayer
+                </span>
+              </div>
+
+              <!-- Quick Actions -->
+              <div class="grid grid-cols-2 gap-2">
+                <button class="bg-[#4682B4] rounded-xl p-2.5 flex items-center gap-2" style="box-shadow: 0 4px 12px rgba(70,130,180,0.3);">
+                  <div class="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+                  </div>
+                  <span class="text-[8px] font-bold text-white">Nuevo Ingreso</span>
+                </button>
+                <button class="bg-white rounded-xl p-2.5 flex items-center gap-2 border-2 border-[#E2E8F0]">
+                  <div class="w-7 h-7 rounded-full bg-[#F8FAFC] flex items-center justify-center border border-[#E2E8F0]">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="#1E293B"><path d="M19 13H5v-2h14v2z"/></svg>
+                  </div>
+                  <span class="text-[8px] font-bold">Nuevo Egreso</span>
+                </button>
+              </div>
+
+              <!-- Filter Chips -->
+              <div class="flex gap-1.5">
+                <span class="text-[7px] font-bold bg-[#4682B4] text-white px-2.5 py-1 rounded-full">Todos</span>
+                <span class="text-[7px] font-bold bg-white text-[#64748B] px-2.5 py-1 rounded-full border border-[#E2E8F0]">Ingresos</span>
+                <span class="text-[7px] font-bold bg-white text-[#64748B] px-2.5 py-1 rounded-full border border-[#E2E8F0]">Egresos</span>
+              </div>
+
+              <!-- Movimientos Recientes -->
+              <div class="flex items-center justify-between">
+                <p class="text-[9px] font-bold">Movimientos Recientes</p>
+                <span class="text-[7px] font-bold text-[#4682B4]">Ver Todo</span>
+              </div>
+
+              <div class="space-y-1.5 flex-1">
+                <!-- Income -->
+                <div class="bg-white rounded-xl p-2 border border-[#E2E8F0] flex items-center gap-2">
+                  <div class="w-8 h-8 rounded-full bg-[#10B981]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 19V5M5 12l7 7 7-7"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[8px] font-bold truncate">Venta #024</p>
+                    <p class="text-[6px] text-[#94A3B8]">2:34 PM - Admin</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-[9px] font-extrabold text-[#10B981]">+$45,000</p>
+                    <p class="text-[5px] font-bold text-[#10B981] tracking-wider">INGRESO</p>
+                  </div>
+                </div>
+                <!-- Expense -->
+                <div class="bg-white rounded-xl p-2 border border-[#E2E8F0] flex items-center gap-2">
+                  <div class="w-8 h-8 rounded-full bg-[#EF4444]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.5"><path d="M12 5v14M5 12l7-7 7 7"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[8px] font-bold truncate">Pago proveedor</p>
+                    <p class="text-[6px] text-[#94A3B8]">1:15 PM - Admin</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-[9px] font-extrabold text-[#EF4444]">-$120,000</p>
+                    <p class="text-[5px] font-bold text-[#EF4444] tracking-wider">EGRESO</p>
+                  </div>
+                </div>
+                <!-- Income 2 -->
+                <div class="bg-white rounded-xl p-2 border border-[#E2E8F0] flex items-center gap-2">
+                  <div class="w-8 h-8 rounded-full bg-[#10B981]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 19V5M5 12l7 7 7-7"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[8px] font-bold truncate">Venta #023</p>
+                    <p class="text-[6px] text-[#94A3B8]">12:50 PM - Admin</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-[9px] font-extrabold text-[#10B981]">+$67,800</p>
+                    <p class="text-[5px] font-bold text-[#10B981] tracking-wider">INGRESO</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Nav -->
+            <div class="bg-white border-t border-[#E2E8F0] flex items-center justify-around px-2 py-1.5 relative">
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+                <span class="text-[6px] text-[#94A3B8]">Panel</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M20 2H4c-1 0-2 1-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1-1-2-2-2z"/></svg>
+                <span class="text-[6px] text-[#94A3B8]">Inventario</span>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-[#1E293B] flex items-center justify-center -mt-5 shadow-lg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+              </div>
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#4682B4"><path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+                <span class="text-[6px] font-bold text-[#4682B4]">Flujo de Caja</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+                <span class="text-[6px] text-[#94A3B8]">Ajustes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h3 class="text-lg font-bold text-text mb-1">Flujo de Caja</h3>
+        <p class="text-sm text-text-secondary text-center">Control total de ingresos y egresos</p>
+      </div>
+
+      <!-- Screen 3: Inventario -->
+      <div class="flex flex-col items-center" data-animate data-delay="300">
+        <div class="phone-mockup mb-6 hover:scale-105 transition-transform duration-500">
+          <div class="w-full h-full bg-[#F8FAFC] flex flex-col text-[#1E293B] overflow-hidden">
+            <div class="px-4 pt-8 pb-2 flex-1 flex flex-col gap-2.5">
+              <!-- Header -->
+              <div class="flex items-center justify-between">
+                <p class="text-[14px] font-bold">Inventario</p>
+                <div class="w-7 h-7 rounded-full bg-[#4682B4] flex items-center justify-center">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+                </div>
+              </div>
+
+              <!-- Search -->
+              <div class="flex items-center gap-1.5 bg-white rounded-xl px-2.5 py-2 border border-[#E2E8F0]">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span class="text-[9px] text-[#94A3B8]">Buscar...</span>
+              </div>
+
+              <!-- Category chips -->
+              <div class="flex gap-1.5 overflow-hidden">
+                <span class="text-[7px] font-bold bg-[#4682B4] text-white px-2.5 py-1 rounded-full whitespace-nowrap flex items-center gap-0.5">
+                  Todas
+                </span>
+                <span class="text-[7px] font-bold bg-white text-[#64748B] px-2.5 py-1 rounded-full border border-[#E2E8F0] whitespace-nowrap">
+                  Bebidas
+                </span>
+                <span class="text-[7px] font-bold bg-white text-[#64748B] px-2.5 py-1 rounded-full border border-[#E2E8F0] whitespace-nowrap">
+                  Snacks
+                </span>
+              </div>
+
+              <!-- Entry count -->
+              <div class="flex items-center justify-between">
+                <p class="text-[7px] font-bold text-[#64748B] tracking-wider uppercase">Productos</p>
+                <span class="text-[7px] bg-[#4682B4]/10 text-[#4682B4] font-bold px-2 py-0.5 rounded-full">156 productos</span>
+              </div>
+
+              <!-- Product List -->
+              <div class="space-y-2 flex-1">
+                <div class="bg-white rounded-xl p-2.5 border border-[#E2E8F0] flex items-center gap-2.5" style="box-shadow: 0 1px 4px rgba(0,0,0,0.04);">
+                  <div class="w-8 h-8 rounded-lg bg-[#4682B4]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#4682B4"><path d="M20 2H4c-1 0-2 1-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1-1-2-2-2z"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[9px] font-bold truncate">Coca-Cola 350ml</p>
+                    <div class="flex items-center gap-2 mt-0.5">
+                      <span class="text-[7px] text-[#64748B]">Qty: 48</span>
+                      <span class="text-[7px] text-[#64748B]">Mar 12</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] bg-[#10B981]/10 text-[#10B981] font-bold px-1.5 py-0.5 rounded-lg">En Stock</span>
+                </div>
+
+                <div class="bg-white rounded-xl p-2.5 border border-[#F97316]/30 flex items-center gap-2.5" style="box-shadow: 0 1px 4px rgba(0,0,0,0.04);">
+                  <div class="w-8 h-8 rounded-lg bg-[#F97316]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#F97316"><path d="M20 2H4c-1 0-2 1-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1-1-2-2-2z"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[9px] font-bold truncate">Pan Bimbo</p>
+                    <div class="flex items-center gap-2 mt-0.5">
+                      <span class="text-[7px] text-[#F97316] font-bold">Qty: 3</span>
+                      <span class="text-[7px] text-[#64748B]">Mar 10</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] bg-[#F97316]/10 text-[#F97316] font-bold px-1.5 py-0.5 rounded-lg flex items-center gap-0.5">
+                    <svg width="6" height="6" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+                    Bajo
+                  </span>
+                </div>
+
+                <div class="bg-white rounded-xl p-2.5 border border-[#E2E8F0] flex items-center gap-2.5" style="box-shadow: 0 1px 4px rgba(0,0,0,0.04);">
+                  <div class="w-8 h-8 rounded-lg bg-[#10B981]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#10B981"><path d="M20 2H4c-1 0-2 1-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1-1-2-2-2z"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[9px] font-bold truncate">Arroz Diana 1kg</p>
+                    <div class="flex items-center gap-2 mt-0.5">
+                      <span class="text-[7px] text-[#64748B]">Qty: 25</span>
+                      <span class="text-[7px] text-[#64748B]">Mar 11</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] bg-[#10B981]/10 text-[#10B981] font-bold px-1.5 py-0.5 rounded-lg">En Stock</span>
+                </div>
+
+                <div class="bg-white rounded-xl p-2.5 border border-[#E2E8F0] flex items-center gap-2.5" style="box-shadow: 0 1px 4px rgba(0,0,0,0.04);">
+                  <div class="w-8 h-8 rounded-lg bg-[#3B82F6]/10 flex items-center justify-center flex-shrink-0">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="#3B82F6"><path d="M20 2H4c-1 0-2 1-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1-1-2-2-2z"/></svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-[9px] font-bold truncate">Agua Cristal 600ml</p>
+                    <div class="flex items-center gap-2 mt-0.5">
+                      <span class="text-[7px] text-[#64748B]">Qty: 62</span>
+                      <span class="text-[7px] text-[#64748B]">Mar 12</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] bg-[#10B981]/10 text-[#10B981] font-bold px-1.5 py-0.5 rounded-lg">En Stock</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Nav -->
+            <div class="bg-white border-t border-[#E2E8F0] flex items-center justify-around px-2 py-1.5 relative">
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+                <span class="text-[6px] text-[#94A3B8]">Panel</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#4682B4"><path d="M20 2H4c-1 0-2 1-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1-1-2-2-2zm-5 12H9v-2h6v2zm5-7H4V4h16v3z"/></svg>
+                <span class="text-[6px] font-bold text-[#4682B4]">Inventario</span>
+              </div>
+              <div class="w-10 h-10 rounded-full bg-[#1E293B] flex items-center justify-center -mt-5 shadow-lg">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+              </div>
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9z"/></svg>
+                <span class="text-[6px] text-[#94A3B8]">Flujo de Caja</span>
+              </div>
+              <div class="flex flex-col items-center">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#94A3B8"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+                <span class="text-[6px] text-[#94A3B8]">Ajustes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h3 class="text-lg font-bold text-text mb-1">Inventario</h3>
+        <p class="text-sm text-text-secondary text-center">Stock actualizado con alertas de bajo inventario</p>
+      </div>
+
+    </div>
+  </div>
+</section>

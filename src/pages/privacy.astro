@@ -1,0 +1,15 @@
+---
+import LegalLayout from "../layouts/LegalLayout.astro";
+import { privacyPolicy } from "../data/legal";
+---
+
+<LegalLayout title="Política de Privacidad" pageTitle="Política de Privacidad">
+  {
+    privacyPolicy.map((section) => (
+      <div class="bg-surface border border-border rounded-xl p-6">
+        <h2 class="text-lg font-bold mb-4">{section.title}</h2>
+        <div class="legal-content text-text-secondary leading-relaxed" set:html={section.content} />
+      </div>
+    ))
+  }
+</LegalLayout>

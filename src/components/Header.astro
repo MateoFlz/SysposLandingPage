@@ -1,0 +1,90 @@
+---
+
+---
+
+<header
+  class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-border"
+>
+  <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-1 text-xl">
+      <span class="font-extrabold text-primary">SYS</span>
+      <span class="font-medium text-text">POS</span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8">
+      <a
+        href="/#features"
+        class="text-sm font-medium text-text-secondary hover:text-text transition-colors"
+      >
+        Funcionalidades
+      </a>
+      <a
+        href="/#app"
+        class="text-sm font-medium text-text-secondary hover:text-text transition-colors"
+      >
+        La App
+      </a>
+      <a
+        href="/#download"
+        class="inline-flex items-center justify-center h-10 px-6 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-xl transition-colors"
+      >
+        Descargar
+      </a>
+    </div>
+
+    <button
+      id="mobile-menu-toggle"
+      class="md:hidden p-2 text-text-secondary hover:text-text transition-colors"
+      aria-label="Abrir menú"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <line x1="4" x2="20" y1="12" y2="12" />
+        <line x1="4" x2="20" y1="6" y2="6" />
+        <line x1="4" x2="20" y1="18" y2="18" />
+      </svg>
+    </button>
+  </nav>
+
+  <div
+    id="mobile-menu"
+    class="hidden md:hidden border-t border-border bg-white px-6 py-4 space-y-3"
+  >
+    <a
+      href="/#features"
+      class="block text-sm font-medium text-text-secondary hover:text-text transition-colors"
+    >
+      Funcionalidades
+    </a>
+    <a
+      href="/#app"
+      class="block text-sm font-medium text-text-secondary hover:text-text transition-colors"
+    >
+      La App
+    </a>
+    <a
+      href="/#download"
+      class="block text-center h-10 leading-10 text-sm font-semibold text-white bg-primary hover:bg-primary-dark rounded-xl transition-colors"
+    >
+      Descargar
+    </a>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("mobile-menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+
+  toggle?.addEventListener("click", () => {
+    menu?.classList.toggle("hidden");
+  });
+</script>

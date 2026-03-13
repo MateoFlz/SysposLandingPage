@@ -1,0 +1,103 @@
+---
+import LegalLayout from "../layouts/LegalLayout.astro";
+import { CONTACT_EMAIL } from "../data/legal";
+---
+
+<LegalLayout
+  title="Solicitud de Eliminación de Datos"
+  pageTitle="Eliminar mis Datos"
+>
+  <div class="bg-surface border border-border rounded-xl p-6">
+    <h2 class="text-lg font-bold mb-4">1. Marco Legal y Derecho de Supresión</h2>
+    <div class="legal-content text-text-secondary leading-relaxed">
+      <p>De conformidad con el artículo 8, literal e) de la <strong>Ley Estatutaria 1581 de 2012</strong> y el artículo 22 del <strong>Decreto 1377 de 2013</strong>, todo titular de datos personales tiene derecho a solicitar la supresión (eliminación) de sus datos personales de las bases de datos del Responsable del Tratamiento.</p>
+      <p>SYSPOS garantiza el ejercicio de este derecho y facilita el procedimiento para que los usuarios puedan solicitar la eliminación completa de su información personal y datos comerciales almacenados en la plataforma.</p>
+    </div>
+  </div>
+
+  <div class="bg-surface border border-border rounded-xl p-6">
+    <h2 class="text-lg font-bold mb-4">2. ¿Qué datos almacenamos?</h2>
+    <div class="legal-content text-text-secondary leading-relaxed">
+      <p>SYSPOS almacena la información necesaria para el funcionamiento del servicio, incluyendo:</p>
+      <ul>
+        <li><strong>Datos de cuenta:</strong> Correo electrónico, nombre de usuario, credenciales de autenticación.</li>
+        <li><strong>Datos empresariales:</strong> Nombre de la empresa, NIT, dirección del establecimiento.</li>
+        <li><strong>Inventario:</strong> Productos, categorías, marcas, proveedores, precios, cantidades y fechas de vencimiento.</li>
+        <li><strong>Ventas y transacciones:</strong> Historial de ventas, métodos de pago utilizados, descuentos aplicados.</li>
+        <li><strong>Flujo de caja:</strong> Sesiones de caja, movimientos de entrada y salida de dinero, arqueos realizados.</li>
+        <li><strong>Cuentas por cobrar:</strong> Créditos otorgados a clientes, pagos parciales y saldos pendientes.</li>
+        <li><strong>Configuraciones:</strong> Impuestos, repartidores y preferencias del negocio.</li>
+      </ul>
+      <p>Todos estos datos están asociados a tu cuenta de usuario y al tenant (identificador de organización) de tu negocio dentro de la arquitectura multi-tenant de SYSPOS.</p>
+    </div>
+  </div>
+
+  <div class="bg-surface border border-border rounded-xl p-6">
+    <h2 class="text-lg font-bold mb-4">3. ¿Qué sucede al eliminar tus datos?</h2>
+    <div class="legal-content text-text-secondary leading-relaxed">
+      <p>Al solicitar la eliminación de datos, se procederá a realizar las siguientes acciones de manera <strong>permanente e irreversible</strong>:</p>
+      <ul>
+        <li>Eliminación de tu cuenta de usuario en la plataforma y en el sistema de autenticación (Firebase Authentication).</li>
+        <li>Eliminación de todos los datos empresariales asociados a tu tenant (empresa).</li>
+        <li>Eliminación del inventario completo: productos, categorías, marcas, proveedores y repartidores.</li>
+        <li>Eliminación del historial de ventas y todas las transacciones comerciales registradas.</li>
+        <li>Eliminación de todas las sesiones de flujo de caja, movimientos y arqueos.</li>
+        <li>Eliminación de las cuentas por cobrar, créditos y registros de pagos de clientes.</li>
+        <li>Eliminación de las configuraciones de impuestos y demás parámetros del negocio.</li>
+      </ul>
+      <p><strong>Advertencia:</strong> Esta acción es completamente irreversible. Una vez eliminados los datos, no será posible recuperarlos bajo ninguna circunstancia. Se recomienda exportar o respaldar cualquier información que considere necesaria antes de realizar la solicitud.</p>
+    </div>
+  </div>
+
+  <div class="bg-surface border border-border rounded-xl p-6">
+    <h2 class="text-lg font-bold mb-4">4. ¿Cómo solicitar la eliminación?</h2>
+    <div class="legal-content text-text-secondary leading-relaxed">
+      <p>Para ejercer tu derecho de supresión de datos personales, debes enviar un correo electrónico con los siguientes datos:</p>
+      <ul>
+        <li><strong>Asunto:</strong> "Solicitud de Eliminación de Datos — SYSPOS"</li>
+        <li><strong>Nombre completo</strong> del titular de la cuenta.</li>
+        <li><strong>Correo electrónico</strong> registrado en la Aplicación.</li>
+        <li><strong>Nombre del negocio</strong> asociado a la cuenta.</li>
+        <li><strong>Declaración expresa</strong> de que desea la eliminación completa de todos sus datos personales y comerciales de la plataforma SYSPOS.</li>
+      </ul>
+    </div>
+    <div class="mt-6">
+      <a
+        href={`mailto:${CONTACT_EMAIL}?subject=Solicitud%20de%20Eliminaci%C3%B3n%20de%20Datos%20%E2%80%94%20SYSPOS&body=Solicito%20la%20eliminaci%C3%B3n%20completa%20de%20todos%20mis%20datos%20personales%20y%20comerciales%20asociados%20a%20mi%20cuenta%20en%20SYSPOS.%0A%0ANombre%20completo%3A%20%0ACorreo%20registrado%3A%20%0ANombre%20del%20negocio%3A%20`}
+        class="inline-flex items-center justify-center gap-2 h-12 px-6 bg-primary text-white font-semibold rounded-xl hover:bg-primary-dark transition-colors"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7" />
+        </svg>
+        Enviar solicitud por correo
+      </a>
+    </div>
+  </div>
+
+  <div class="bg-surface border border-border rounded-xl p-6">
+    <h2 class="text-lg font-bold mb-4">5. Plazo de Procesamiento</h2>
+    <div class="legal-content text-text-secondary leading-relaxed">
+      <p>De conformidad con el artículo 15 de la Ley 1581 de 2012, tu solicitud será procesada en un plazo máximo de <strong>quince (15) días hábiles</strong> contados a partir del día siguiente a la fecha de recibo de la solicitud. En caso de que no sea posible atenderla dentro de dicho término, se te informará los motivos de la demora y la nueva fecha de atención, la cual no podrá superar los <strong>ocho (8) días hábiles</strong> adicionales.</p>
+      <p>Recibirás una confirmación por correo electrónico una vez que tus datos hayan sido completamente eliminados de nuestros sistemas.</p>
+    </div>
+  </div>
+
+  <div class="bg-surface border border-border rounded-xl p-6">
+    <h2 class="text-lg font-bold mb-4">6. Excepciones</h2>
+    <div class="legal-content text-text-secondary leading-relaxed">
+      <p>SYSPOS podrá retener ciertos datos personales cuando exista una obligación legal, contractual o regulatoria que así lo exija. En tales casos, se informará al titular sobre la retención parcial de datos, indicando la base legal que sustenta dicha retención y el periodo estimado de conservación.</p>
+      <p>Para más información sobre el tratamiento de datos personales, consulta nuestra <a href="/privacy" class="text-primary hover:text-primary-dark underline">Política de Privacidad</a> y nuestra <a href="/data-policy" class="text-primary hover:text-primary-dark underline">Política de Tratamiento de Datos</a>.</p>
+    </div>
+  </div>
+</LegalLayout>

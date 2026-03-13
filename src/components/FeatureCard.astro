@@ -1,0 +1,52 @@
+---
+interface Props {
+  icon: string;
+  title: string;
+  description: string;
+  delay?: number;
+}
+
+const { icon, title, description, delay = 0 } = Astro.props;
+
+const icons: Record<string, string> = {
+  "shopping-cart":
+    '<path d="M2 3h2l3.6 7.59-1.35 2.45A2 2 0 008 16h12M8 16a2 2 0 100 4 2 2 0 000-4zm10 0a2 2 0 100 4 2 2 0 000-4z"/><path d="M6.16 6h15.09l-2.76 8H8.84"/>',
+  package:
+    '<path d="M16.5 9.4l-9-5.19M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>',
+  wallet:
+    '<path d="M19 7V4a1 1 0 00-1-1H5a2 2 0 000 4h15a1 1 0 011 1v4h-3a2 2 0 000 4h3a1 1 0 001-1v-4"/><path d="M3 5v14a2 2 0 002 2h15a1 1 0 001-1v-4"/>',
+  "bar-chart":
+    '<line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/>',
+  users:
+    '<path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>',
+  tags: '<path d="M9 5H2v7l6.29 6.29c.94.94 2.48.94 3.42 0l3.58-3.58c.94-.94.94-2.48 0-3.42L9 5z"/><path d="M6 9.01V9"/><path d="M15 5s2-2 4-2 4 2 4 4-2 4-2 4"/>',
+};
+---
+
+<div
+  data-animate
+  data-delay={delay.toString()}
+  class="bg-surface rounded-xl p-6 border border-border hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+  style={`box-shadow: 0 4px 20px rgba(70, 130, 180, 0.08);`}
+>
+  <div
+    class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="text-primary"
+    >
+      <Fragment set:html={icons[icon] || ""} />
+    </svg>
+  </div>
+  <h3 class="text-lg font-bold mb-2">{title}</h3>
+  <p class="text-sm text-text-secondary leading-relaxed">{description}</p>
+</div>
